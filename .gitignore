@@ -1,0 +1,10 @@
+.env
+.venv/
+.idea/
+__pycache__/
+*.pyc
+.pytest_cache/
+allocator_memo.db
+.streamlit/secrets.toml
+dist/
+build/
